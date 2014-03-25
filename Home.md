@@ -1,6 +1,6 @@
 Welcome to the mpld3 wiki!
 
-# mpld3 missing features
+### mpld3 missing features
 
 There are many aspects of matplotlib plots which are not accurately reflected in mpld3 renderings. Many of these are known, some are simple fixes, and some are more complex.  Below is a list of these: please feel free to add to them:
 
