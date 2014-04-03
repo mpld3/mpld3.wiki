@@ -8,6 +8,6 @@ Option 2: by Jim Gray
 ---------------------
 ![](https://pbs.twimg.com/media/BkUDKgDCYAAfJG2.png:large)
 
-Option 3: by Kevin Davenport
----------------------
-![](http://kldavenport.com/MPLD3.png:large)
+Option 1: Jake's Horrible Logo
+------------------------------
+![](https://kldavenport.com/MPLD3.png)
