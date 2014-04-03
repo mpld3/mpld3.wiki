@@ -10,4 +10,4 @@ Option 2: by Jim Gray
 
 Option 3: by Kevin Davenport
 ---------------------
-![](https://kldavenport.com/mpld3.png:large)
+![](http://kldavenport.com/MPLD3.png:large)
