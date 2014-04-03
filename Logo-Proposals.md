@@ -7,3 +7,7 @@ Option 1: Jake's Horrible Logo
 Option 2: by Jim Gray
 ---------------------
 ![](https://pbs.twimg.com/media/BkUDKgDCYAAfJG2.png:large)
+
+Option 3: by Kevin Davenport
+---------------------
+![](https://kldavenport.mpld3.png:large)
