@@ -1,0 +1,5 @@
+After my [call out](https://twitter.com/jakevdp/status/451763349760376832) on twitter, several people made some potential logos for mpld3.  If you have one, please list it here so we can compare them side-by-side! The image will have to be hosted somewhere else, and linked here.
+
+Option 1: Jake's Horrible Logo
+------------------------------
+![](https://raw.githubusercontent.com/jakevdp/mpld3/master/doc/logos/mpld3-256.png)
