@@ -3,3 +3,7 @@ After my [call out](https://twitter.com/jakevdp/status/451763349760376832) on tw
 Option 1: Jake's Horrible Logo
 ------------------------------
 ![](https://raw.githubusercontent.com/jakevdp/mpld3/master/doc/logos/mpld3-256.png)
+
+Option 2: by Jim Gray
+---------------------
+![](https://pbs.twimg.com/media/BkUDKgDCYAAfJG2.png:large)
