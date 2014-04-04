@@ -11,3 +11,7 @@ Option 2: by Jim Gray
 Option 3: by Kevin Davenport
 ------------------------------
 ![](http://kldavenport.com/wp-content/uploads/2014/04/mpld3.png)
+
+Option 4: by Morgan Fouesneau
+-----------------------------
+![](http://www.astro.washington.edu/users/jakevdp/mpd3_try.png)
