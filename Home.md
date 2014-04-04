@@ -9,6 +9,7 @@ Things that should be fixed:
 - Points do not appear in legends
 - the figure background color is not correctly applied.
 - axis colors and tick colors are not faithfully applied.
+- fonts are not faithfully translated to d3
 
 Things that will be very difficult to fix:
 - objects with mixed transforms (e.g. lines created by ``plt.axvline`` and ``plt.axhline``) are not correctly rendered.
