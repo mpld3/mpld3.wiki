@@ -18,4 +18,4 @@ Option 4: by Morgan Fouesneau
 
 Option 5: by Joshua Adelman
 ---------------------------
-![](https://www.dropbox.com/s/0ititt7bxjro7ky/mpld3_logos.png)
+![](https://dl.dropbox.com/s/0ititt7bxjro7ky/mpld3_logos.png)
