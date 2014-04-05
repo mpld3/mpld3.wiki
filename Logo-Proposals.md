@@ -15,3 +15,7 @@ Option 3: by Kevin Davenport
 Option 4: by Morgan Fouesneau
 -----------------------------
 ![](http://www.astro.washington.edu/users/jakevdp/mpd3_try.png)
+
+Option 5: by Joshua Adelman
+---------------------------
+![](https://www.dropbox.com/s/0ititt7bxjro7ky/mpld3_logos.png)
