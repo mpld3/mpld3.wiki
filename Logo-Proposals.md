@@ -10,7 +10,7 @@ Option 2: by Jim Gray
 
 Option 3: by Kevin Davenport
 ------------------------------
-![](http://kldavenport.com/wp-content/uploads/2014/04/mpld3.png)
+![](http://kldavenport.com/wp-content/uploads/2014/04/mpld3_v2.png)
 
 Option 4: by Morgan Fouesneau
 -----------------------------
