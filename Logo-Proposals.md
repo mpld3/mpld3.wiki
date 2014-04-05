@@ -19,3 +19,7 @@ Option 4: by Morgan Fouesneau
 Option 5: by Joshua Adelman
 ---------------------------
 ![](https://dl.dropbox.com/s/0ititt7bxjro7ky/mpld3_logos.png)
+
+Option 6: by Dirk Loss
+---------------------------
+![](http://dirk-loss.de/mpld3-logo_dloss.png)
