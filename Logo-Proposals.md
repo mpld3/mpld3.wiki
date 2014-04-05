@@ -24,6 +24,6 @@ Option 6: by Dirk Loss
 ---------------------------
 ![](http://dirk-loss.de/mpld3-logo_dloss.png)
 
-Option 7: debjan
+Option 7: by debjan
 ----------------
 ![marry me](http://i.imgur.com/uHRjoz3.png)
