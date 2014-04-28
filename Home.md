@@ -9,6 +9,7 @@ Things that should be fixed:
 - the figure background color is not correctly applied. (note: the reason this was not done from the beginning is that the default background color is an ugly shade of gray. On savefig, matplotlib overrides this default: a behavior I've never fully understood. Why have a different default when a graph is viewed and when it is saved? IPython gets around this by modifying the rc file when ``%matplotlib`` is run. We'll have to come up with a similar hack for mpld3)
 - axis colors and tick colors are not faithfully applied.
 - fonts are not faithfully translated to d3
+- quadmesh uses a polygon collection as an approximation (see, e.g. colorbars). The built-in SVG backend has a means of approximating this; we should do the same within mpld3.
 
 Things that will be very difficult to fix:
 - objects with mixed transforms (e.g. lines created by ``plt.axvline`` and ``plt.axhline``) are not correctly rendered.
