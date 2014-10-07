@@ -12,6 +12,7 @@ Things that should be fixed:
 - fonts are not faithfully translated to d3
 - quadmesh uses a polygon collection as an approximation (see, e.g. colorbars). The built-in SVG backend has a means of approximating this; we should do the same within mpld3.
 - `drawstyle='steps'` has no effect in `plt.plot`
+- `plt.text` does not show newlines or latex faithfully
 
 Things that will be very difficult to fix:
 - objects with mixed transforms (e.g. lines created by ``plt.axvline`` and ``plt.axhline``) are not correctly rendered.
