@@ -15,6 +15,7 @@ Things that should be fixed:
 - `plt.text` does not show newlines or latex faithfully
 - markers for `plt.scatter` do not appear in legends
 - all line styles ('dashed', 'dotted', etc) render as solid lines in plt.vlines()
+- `plt.annotate` does not get the text positions or embellishments right
 
 Things that will be very difficult to fix:
 - objects with mixed transforms (e.g. lines created by ``plt.axvline`` and ``plt.axhline``) are not correctly rendered.
