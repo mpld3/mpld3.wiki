@@ -20,3 +20,4 @@ Things that should be fixed:
 Things that will be very difficult to fix:
 - objects with mixed transforms (e.g. lines created by ``plt.axvline`` and ``plt.axhline``) are not correctly rendered.
 - tick locations and tick formatting is not accurately reflected
+- ``plt.xkcd()``
