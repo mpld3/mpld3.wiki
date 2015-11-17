@@ -21,3 +21,4 @@ Things that will be very difficult to fix:
 - objects with mixed transforms (e.g. lines created by ``plt.axvline`` and ``plt.axhline``) are not correctly rendered.
 - tick locations and tick formatting is not accurately reflected
 - ``plt.xkcd()``
+- ``mpl_toolkits.mplot3d.Axes3D`` and any related 3d plotting stuff
