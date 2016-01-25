@@ -16,6 +16,7 @@ Things that should be fixed:
 - markers for `plt.scatter` do not appear in legends
 - all line styles ('dashed', 'dotted', etc) render as solid lines in plt.vlines()
 - `plt.annotate` does not get the text positions or embellishments right
+- `ticker.MultipleLocator` is not supported
 
 Things that will be very difficult to fix:
 - objects with mixed transforms (e.g. lines created by ``plt.axvline`` and ``plt.axhline``) are not correctly rendered.
